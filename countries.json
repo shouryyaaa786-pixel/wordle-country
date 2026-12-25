@@ -1,0 +1,2072 @@
+[
+  {
+    "name": "Afghanistan",
+    "capital": "Kabul",
+    "lat": 34.526011,
+    "lon": 69.177684,
+    "iso2": "AF",
+    "iso3": "AFG",
+    "continent": "Asia"
+  },
+  {
+    "name": "Albania",
+    "capital": "Tirana",
+    "lat": 41.326873,
+    "lon": 19.818791,
+    "iso2": "AL",
+    "iso3": "ALB",
+    "continent": "Europe"
+  },
+  {
+    "name": "Algeria",
+    "capital": "Algiers",
+    "lat": 36.775361,
+    "lon": 3.060188,
+    "iso2": "DZ",
+    "iso3": "DZA",
+    "continent": "Africa"
+  },
+  {
+    "name": "American Samoa",
+    "capital": "Pago Pago",
+    "lat": -14.275479,
+    "lon": -170.70483,
+    "iso2": "AS",
+    "iso3": "ASM",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Angola",
+    "capital": "Luanda",
+    "lat": -8.82727,
+    "lon": 13.243951,
+    "iso2": "AO",
+    "iso3": "AGO",
+    "continent": "Africa"
+  },
+  {
+    "name": "Anguilla",
+    "capital": "The Valley",
+    "lat": 41.559572,
+    "lon": -98.980548,
+    "iso2": "AI",
+    "iso3": "AIA",
+    "continent": "Americas"
+  },
+  {
+    "name": "Antigua and Barbuda",
+    "capital": "Saint John's",
+    "lat": 47.561701,
+    "lon": -52.715149,
+    "iso2": "AG",
+    "iso3": "ATG",
+    "continent": "Americas"
+  },
+  {
+    "name": "Argentina",
+    "capital": "Buenos Aires",
+    "lat": -34.607568,
+    "lon": -58.437089,
+    "iso2": "AR",
+    "iso3": "ARG",
+    "continent": "Americas"
+  },
+  {
+    "name": "Armenia",
+    "capital": "Yerevan",
+    "lat": 40.177612,
+    "lon": 44.512585,
+    "iso2": "AM",
+    "iso3": "ARM",
+    "continent": "Asia"
+  },
+  {
+    "name": "Aruba",
+    "capital": "Oranjestad",
+    "lat": 12.526874,
+    "lon": -70.035684,
+    "iso2": "AW",
+    "iso3": "ABW",
+    "continent": "Americas"
+  },
+  {
+    "name": "Australia",
+    "capital": "Canberra",
+    "lat": -35.297591,
+    "lon": 149.101268,
+    "iso2": "AU",
+    "iso3": "AUS",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Austria",
+    "capital": "Vienna",
+    "lat": 48.208354,
+    "lon": 16.372504,
+    "iso2": "AT",
+    "iso3": "AUT",
+    "continent": "Europe"
+  },
+  {
+    "name": "Azerbaijan",
+    "capital": "Baku",
+    "lat": 40.375443,
+    "lon": 49.832675,
+    "iso2": "AZ",
+    "iso3": "AZE",
+    "continent": "Asia"
+  },
+  {
+    "name": "Bahamas",
+    "capital": "Nassau",
+    "lat": 25.078346,
+    "lon": -77.338333,
+    "iso2": "BS",
+    "iso3": "BHS",
+    "continent": "Americas"
+  },
+  {
+    "name": "Bahrain",
+    "capital": "Manama",
+    "lat": 26.223504,
+    "lon": 50.582244,
+    "iso2": "BH",
+    "iso3": "BHR",
+    "continent": "Asia"
+  },
+  {
+    "name": "Bangladesh",
+    "capital": "Dhaka",
+    "lat": 23.759357,
+    "lon": 90.378814,
+    "iso2": "BD",
+    "iso3": "BGD",
+    "continent": "Asia"
+  },
+  {
+    "name": "Barbados",
+    "capital": "Bridgetown",
+    "lat": 13.097783,
+    "lon": -59.618418,
+    "iso2": "BB",
+    "iso3": "BRB",
+    "continent": "Americas"
+  },
+  {
+    "name": "Belarus",
+    "capital": "Minsk",
+    "lat": 53.902334,
+    "lon": 27.561879,
+    "iso2": "BY",
+    "iso3": "BLR",
+    "continent": "Europe"
+  },
+  {
+    "name": "Belgium",
+    "capital": "Brussels",
+    "lat": 50.846557,
+    "lon": 4.351697,
+    "iso2": "BE",
+    "iso3": "BEL",
+    "continent": "Europe"
+  },
+  {
+    "name": "Belize",
+    "capital": "Belmopan",
+    "lat": 17.250199,
+    "lon": -88.770018,
+    "iso2": "BZ",
+    "iso3": "BLZ",
+    "continent": "Americas"
+  },
+  {
+    "name": "Benin",
+    "capital": "Porto-Novo",
+    "lat": 6.499072,
+    "lon": 2.625336,
+    "iso2": "BJ",
+    "iso3": "BEN",
+    "continent": "Africa"
+  },
+  {
+    "name": "Bermuda",
+    "capital": "Hamilton",
+    "lat": 43.25608,
+    "lon": -79.872858,
+    "iso2": "BM",
+    "iso3": "BMU",
+    "continent": "Americas"
+  },
+  {
+    "name": "Bhutan",
+    "capital": "Thimphu",
+    "lat": 27.472762,
+    "lon": 89.629548,
+    "iso2": "BT",
+    "iso3": "BTN",
+    "continent": "Asia"
+  },
+  {
+    "name": "Bolivia, Plurinational State of",
+    "capital": "Sucre",
+    "lat": -19.047725,
+    "lon": -65.259431,
+    "iso2": "BO",
+    "iso3": "BOL",
+    "continent": "Americas"
+  },
+  {
+    "name": "Bosnia and Herzegovina",
+    "capital": "Sarajevo",
+    "lat": 43.851977,
+    "lon": 18.386687,
+    "iso2": "BA",
+    "iso3": "BIH",
+    "continent": "Europe"
+  },
+  {
+    "name": "Botswana",
+    "capital": "Gaborone",
+    "lat": -24.658136,
+    "lon": 25.908847,
+    "iso2": "BW",
+    "iso3": "BWA",
+    "continent": "Africa"
+  },
+  {
+    "name": "Brazil",
+    "capital": "Brasília",
+    "lat": -10.333333,
+    "lon": -53.2,
+    "iso2": "BR",
+    "iso3": "BRA",
+    "continent": "Americas"
+  },
+  {
+    "name": "British Indian Ocean Territory",
+    "capital": "Diego Garcia",
+    "lat": -7.338358,
+    "lon": 72.471815,
+    "iso2": "IO",
+    "iso3": "IOT",
+    "continent": "Africa"
+  },
+  {
+    "name": "Brunei Darussalam",
+    "capital": "Bandar Seri Begawan",
+    "lat": 4.889545,
+    "lon": 114.941757,
+    "iso2": "BN",
+    "iso3": "BRN",
+    "continent": "Asia"
+  },
+  {
+    "name": "Bulgaria",
+    "capital": "Sofia",
+    "lat": -15.25384,
+    "lon": 48.256216,
+    "iso2": "BG",
+    "iso3": "BGR",
+    "continent": "Europe"
+  },
+  {
+    "name": "Burkina Faso",
+    "capital": "Ouagadougou",
+    "lat": 12.368187,
+    "lon": -1.527094,
+    "iso2": "BF",
+    "iso3": "BFA",
+    "continent": "Africa"
+  },
+  {
+    "name": "Burundi",
+    "capital": "Bujumbura",
+    "lat": -3.363812,
+    "lon": 29.367503,
+    "iso2": "BI",
+    "iso3": "BDI",
+    "continent": "Africa"
+  },
+  {
+    "name": "Cabo Verde",
+    "capital": "Praia",
+    "lat": 14.916017,
+    "lon": -23.509613,
+    "iso2": "CV",
+    "iso3": "CPV",
+    "continent": "Africa"
+  },
+  {
+    "name": "Cambodia",
+    "capital": "Phnom Penh",
+    "lat": 11.568271,
+    "lon": 104.922443,
+    "iso2": "KH",
+    "iso3": "KHM",
+    "continent": "Asia"
+  },
+  {
+    "name": "Cameroon",
+    "capital": "Yaoundé",
+    "lat": 3.868987,
+    "lon": 11.521334,
+    "iso2": "CM",
+    "iso3": "CMR",
+    "continent": "Africa"
+  },
+  {
+    "name": "Canada",
+    "capital": "Ottawa",
+    "lat": 45.421106,
+    "lon": -75.690308,
+    "iso2": "CA",
+    "iso3": "CAN",
+    "continent": "Americas"
+  },
+  {
+    "name": "Cayman Islands",
+    "capital": "George Town",
+    "lat": 5.414568,
+    "lon": 100.329804,
+    "iso2": "KY",
+    "iso3": "CYM",
+    "continent": "Americas"
+  },
+  {
+    "name": "Central African Republic",
+    "capital": "Bangui",
+    "lat": 4.390715,
+    "lon": 18.550913,
+    "iso2": "CF",
+    "iso3": "CAF",
+    "continent": "Africa"
+  },
+  {
+    "name": "Chad",
+    "capital": "N'Djamena",
+    "lat": 12.119154,
+    "lon": 15.050276,
+    "iso2": "TD",
+    "iso3": "TCD",
+    "continent": "Africa"
+  },
+  {
+    "name": "Chile",
+    "capital": "Santiago",
+    "lat": 9.869479,
+    "lon": -83.798075,
+    "iso2": "CL",
+    "iso3": "CHL",
+    "continent": "Americas"
+  },
+  {
+    "name": "China",
+    "capital": "Beijing",
+    "lat": 39.906217,
+    "lon": 116.391276,
+    "iso2": "CN",
+    "iso3": "CHN",
+    "continent": "Asia"
+  },
+  {
+    "name": "Christmas Island",
+    "capital": "Flying Fish Cove",
+    "lat": -10.426665,
+    "lon": 105.668672,
+    "iso2": "CX",
+    "iso3": "CXR",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Cocos (Keeling) Islands",
+    "capital": "West Island",
+    "lat": -12.189848,
+    "lon": 96.830449,
+    "iso2": "CC",
+    "iso3": "CCK",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Colombia",
+    "capital": "Bogotá",
+    "lat": 4.59808,
+    "lon": -74.076044,
+    "iso2": "CO",
+    "iso3": "COL",
+    "continent": "Americas"
+  },
+  {
+    "name": "Comoros",
+    "capital": "Moroni",
+    "lat": -11.693126,
+    "lon": 43.254304,
+    "iso2": "KM",
+    "iso3": "COM",
+    "continent": "Africa"
+  },
+  {
+    "name": "Congo",
+    "capital": "Brazzaville",
+    "lat": -4.269441,
+    "lon": 15.271226,
+    "iso2": "CG",
+    "iso3": "COG",
+    "continent": "Africa"
+  },
+  {
+    "name": "Congo, The Democratic Republic of the",
+    "capital": "Kinshasa",
+    "lat": -4.321706,
+    "lon": 15.312597,
+    "iso2": "CD",
+    "iso3": "COD",
+    "continent": "Africa"
+  },
+  {
+    "name": "Cook Islands",
+    "capital": "Avarua",
+    "lat": -21.207474,
+    "lon": -159.770814,
+    "iso2": "CK",
+    "iso3": "COK",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Costa Rica",
+    "capital": "San José",
+    "lat": 9.932543,
+    "lon": -84.079578,
+    "iso2": "CR",
+    "iso3": "CRI",
+    "continent": "Americas"
+  },
+  {
+    "name": "Croatia",
+    "capital": "Zagreb",
+    "lat": 45.813177,
+    "lon": 15.977048,
+    "iso2": "HR",
+    "iso3": "HRV",
+    "continent": "Europe"
+  },
+  {
+    "name": "Cuba",
+    "capital": "Havana",
+    "lat": 23.135305,
+    "lon": -82.358963,
+    "iso2": "CU",
+    "iso3": "CUB",
+    "continent": "Americas"
+  },
+  {
+    "name": "Cyprus",
+    "capital": "Nicosia",
+    "lat": 35.17393,
+    "lon": 33.364726,
+    "iso2": "CY",
+    "iso3": "CYP",
+    "continent": "Europe"
+  },
+  {
+    "name": "Czechia",
+    "capital": "Prague",
+    "lat": 50.087465,
+    "lon": 14.421254,
+    "iso2": "CZ",
+    "iso3": "CZE",
+    "continent": "Europe"
+  },
+  {
+    "name": "Côte d'Ivoire",
+    "capital": "Yamoussoukro",
+    "lat": 6.809107,
+    "lon": -5.273263,
+    "iso2": "CI",
+    "iso3": "CIV",
+    "continent": "Africa"
+  },
+  {
+    "name": "Denmark",
+    "capital": "Copenhagen",
+    "lat": 55.686724,
+    "lon": 12.570072,
+    "iso2": "DK",
+    "iso3": "DNK",
+    "continent": "Europe"
+  },
+  {
+    "name": "Djibouti",
+    "capital": "Djibouti",
+    "lat": 11.814597,
+    "lon": 42.845306,
+    "iso2": "DJ",
+    "iso3": "DJI",
+    "continent": "Africa"
+  },
+  {
+    "name": "Dominica",
+    "capital": "Roseau",
+    "lat": 48.771037,
+    "lon": -95.769788,
+    "iso2": "DM",
+    "iso3": "DMA",
+    "continent": "Americas"
+  },
+  {
+    "name": "Dominican Republic",
+    "capital": "Santo Domingo",
+    "lat": 18.480197,
+    "lon": -69.942111,
+    "iso2": "DO",
+    "iso3": "DOM",
+    "continent": "Americas"
+  },
+  {
+    "name": "Ecuador",
+    "capital": "Quito",
+    "lat": -0.220164,
+    "lon": -78.512327,
+    "iso2": "EC",
+    "iso3": "ECU",
+    "continent": "Americas"
+  },
+  {
+    "name": "Egypt",
+    "capital": "Cairo",
+    "lat": 30.048819,
+    "lon": 31.243666,
+    "iso2": "EG",
+    "iso3": "EGY",
+    "continent": "Africa"
+  },
+  {
+    "name": "El Salvador",
+    "capital": "San Salvador",
+    "lat": 13.698994,
+    "lon": -89.191425,
+    "iso2": "SV",
+    "iso3": "SLV",
+    "continent": "Americas"
+  },
+  {
+    "name": "Equatorial Guinea",
+    "capital": "Malabo",
+    "lat": 3.752828,
+    "lon": 8.780061,
+    "iso2": "GQ",
+    "iso3": "GNQ",
+    "continent": "Africa"
+  },
+  {
+    "name": "Eritrea",
+    "capital": "Asmara",
+    "lat": 15.338967,
+    "lon": 38.932676,
+    "iso2": "ER",
+    "iso3": "ERI",
+    "continent": "Africa"
+  },
+  {
+    "name": "Estonia",
+    "capital": "Tallinn",
+    "lat": 59.437216,
+    "lon": 24.745369,
+    "iso2": "EE",
+    "iso3": "EST",
+    "continent": "Europe"
+  },
+  {
+    "name": "Eswatini",
+    "capital": "Lobamba",
+    "lat": -26.446285,
+    "lon": 31.208378,
+    "iso2": "SZ",
+    "iso3": "SWZ",
+    "continent": "Africa"
+  },
+  {
+    "name": "Ethiopia",
+    "capital": "Addis Ababa",
+    "lat": 9.010793,
+    "lon": 38.761252,
+    "iso2": "ET",
+    "iso3": "ETH",
+    "continent": "Africa"
+  },
+  {
+    "name": "Falkland Islands (Malvinas)",
+    "capital": "Stanley",
+    "lat": -51.695058,
+    "lon": -57.849169,
+    "iso2": "FK",
+    "iso3": "FLK",
+    "continent": "Americas"
+  },
+  {
+    "name": "Faroe Islands",
+    "capital": "Tórshavn",
+    "lat": 62.012,
+    "lon": -6.768,
+    "iso2": "FO",
+    "iso3": "FRO",
+    "continent": "Europe"
+  },
+  {
+    "name": "Fiji",
+    "capital": "Suva",
+    "lat": -18.141588,
+    "lon": 178.442166,
+    "iso2": "FJ",
+    "iso3": "FJI",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Finland",
+    "capital": "Helsinki",
+    "lat": 60.16741,
+    "lon": 24.942577,
+    "iso2": "FI",
+    "iso3": "FIN",
+    "continent": "Europe"
+  },
+  {
+    "name": "France",
+    "capital": "Paris",
+    "lat": 48.856697,
+    "lon": 2.351462,
+    "iso2": "FR",
+    "iso3": "FRA",
+    "continent": "Europe"
+  },
+  {
+    "name": "French Guiana",
+    "capital": "Cayenne",
+    "lat": 4.937114,
+    "lon": -52.325831,
+    "iso2": "GF",
+    "iso3": "GUF",
+    "continent": "Americas"
+  },
+  {
+    "name": "French Polynesia",
+    "capital": "Papeetē",
+    "lat": -17.537384,
+    "lon": -149.565996,
+    "iso2": "PF",
+    "iso3": "PYF",
+    "continent": "Oceania"
+  },
+  {
+    "name": "French Southern Territories",
+    "capital": "Port-aux-Français",
+    "lat": -49.353677,
+    "lon": 70.243567,
+    "iso2": "TF",
+    "iso3": "ATF",
+    "continent": ""
+  },
+  {
+    "name": "Gabon",
+    "capital": "Libreville",
+    "lat": 0.390002,
+    "lon": 9.454001,
+    "iso2": "GA",
+    "iso3": "GAB",
+    "continent": "Africa"
+  },
+  {
+    "name": "Gambia",
+    "capital": "Banjul",
+    "lat": 13.441346,
+    "lon": -16.562471,
+    "iso2": "GM",
+    "iso3": "GMB",
+    "continent": "Africa"
+  },
+  {
+    "name": "Georgia",
+    "capital": "Tbilisi",
+    "lat": 41.693459,
+    "lon": 44.80145,
+    "iso2": "GE",
+    "iso3": "GEO",
+    "continent": "Asia"
+  },
+  {
+    "name": "Germany",
+    "capital": "Berlin",
+    "lat": 52.517036,
+    "lon": 13.38886,
+    "iso2": "DE",
+    "iso3": "DEU",
+    "continent": "Europe"
+  },
+  {
+    "name": "Ghana",
+    "capital": "Accra",
+    "lat": 5.560014,
+    "lon": -0.205744,
+    "iso2": "GH",
+    "iso3": "GHA",
+    "continent": "Africa"
+  },
+  {
+    "name": "Gibraltar",
+    "capital": "Gibraltar",
+    "lat": 36.140807,
+    "lon": -5.35413,
+    "iso2": "GI",
+    "iso3": "GIB",
+    "continent": "Europe"
+  },
+  {
+    "name": "Greece",
+    "capital": "Athens",
+    "lat": 37.983941,
+    "lon": 23.728305,
+    "iso2": "GR",
+    "iso3": "GRC",
+    "continent": "Europe"
+  },
+  {
+    "name": "Greenland",
+    "capital": "Nuuk",
+    "lat": 64.175029,
+    "lon": -51.735539,
+    "iso2": "GL",
+    "iso3": "GRL",
+    "continent": "Americas"
+  },
+  {
+    "name": "Grenada",
+    "capital": "St. George's",
+    "lat": 48.658138,
+    "lon": 6.928099,
+    "iso2": "GD",
+    "iso3": "GRD",
+    "continent": "Americas"
+  },
+  {
+    "name": "Guadeloupe",
+    "capital": "Basse-Terre",
+    "lat": 16.000078,
+    "lon": -61.733337,
+    "iso2": "GP",
+    "iso3": "GLP",
+    "continent": "Americas"
+  },
+  {
+    "name": "Guam",
+    "capital": "Hagåtña",
+    "lat": 13.472745,
+    "lon": 144.752018,
+    "iso2": "GU",
+    "iso3": "GUM",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Guatemala",
+    "capital": "Guatemala City",
+    "lat": 14.622233,
+    "lon": -90.518519,
+    "iso2": "GT",
+    "iso3": "GTM",
+    "continent": "Americas"
+  },
+  {
+    "name": "Guernsey",
+    "capital": "St. Peter Port",
+    "lat": 49.456814,
+    "lon": -2.538998,
+    "iso2": "GG",
+    "iso3": "GGY",
+    "continent": "Europe"
+  },
+  {
+    "name": "Guinea",
+    "capital": "Conakry",
+    "lat": 9.51706,
+    "lon": -13.699843,
+    "iso2": "GN",
+    "iso3": "GIN",
+    "continent": "Africa"
+  },
+  {
+    "name": "Guinea-Bissau",
+    "capital": "Bissau",
+    "lat": 11.861324,
+    "lon": -15.583055,
+    "iso2": "GW",
+    "iso3": "GNB",
+    "continent": "Africa"
+  },
+  {
+    "name": "Guyana",
+    "capital": "Georgetown",
+    "lat": 6.802577,
+    "lon": -58.162861,
+    "iso2": "GY",
+    "iso3": "GUY",
+    "continent": "Americas"
+  },
+  {
+    "name": "Haiti",
+    "capital": "Port-au-Prince",
+    "lat": 18.547327,
+    "lon": -72.339593,
+    "iso2": "HT",
+    "iso3": "HTI",
+    "continent": "Americas"
+  },
+  {
+    "name": "Honduras",
+    "capital": "Tegucigalpa",
+    "lat": 14.105686,
+    "lon": -87.204676,
+    "iso2": "HN",
+    "iso3": "HND",
+    "continent": "Americas"
+  },
+  {
+    "name": "Hong Kong",
+    "capital": "City of Victoria",
+    "lat": -36.59861,
+    "lon": 144.678005,
+    "iso2": "HK",
+    "iso3": "HKG",
+    "continent": "Asia"
+  },
+  {
+    "name": "Hungary",
+    "capital": "Budapest",
+    "lat": 47.498382,
+    "lon": 19.040471,
+    "iso2": "HU",
+    "iso3": "HUN",
+    "continent": "Europe"
+  },
+  {
+    "name": "Iceland",
+    "capital": "Reykjavik",
+    "lat": 64.145981,
+    "lon": -21.942237,
+    "iso2": "IS",
+    "iso3": "ISL",
+    "continent": "Europe"
+  },
+  {
+    "name": "India",
+    "capital": "New Delhi",
+    "lat": 28.614179,
+    "lon": 77.202266,
+    "iso2": "IN",
+    "iso3": "IND",
+    "continent": "Asia"
+  },
+  {
+    "name": "Indonesia",
+    "capital": "Jakarta",
+    "lat": -6.175394,
+    "lon": 106.827183,
+    "iso2": "ID",
+    "iso3": "IDN",
+    "continent": "Asia"
+  },
+  {
+    "name": "Iran, Islamic Republic of",
+    "capital": "Tehran",
+    "lat": 35.700618,
+    "lon": 51.401378,
+    "iso2": "IR",
+    "iso3": "IRN",
+    "continent": "Asia"
+  },
+  {
+    "name": "Iraq",
+    "capital": "Baghdad",
+    "lat": 33.302431,
+    "lon": 44.378799,
+    "iso2": "IQ",
+    "iso3": "IRQ",
+    "continent": "Asia"
+  },
+  {
+    "name": "Ireland",
+    "capital": "Dublin",
+    "lat": 53.349764,
+    "lon": -6.260273,
+    "iso2": "IE",
+    "iso3": "IRL",
+    "continent": "Europe"
+  },
+  {
+    "name": "Isle of Man",
+    "capital": "Douglas",
+    "lat": 39.762842,
+    "lon": -88.217052,
+    "iso2": "IM",
+    "iso3": "IMN",
+    "continent": "Europe"
+  },
+  {
+    "name": "Israel",
+    "capital": "Jerusalem",
+    "lat": 31.778345,
+    "lon": 35.225079,
+    "iso2": "IL",
+    "iso3": "ISR",
+    "continent": "Asia"
+  },
+  {
+    "name": "Italy",
+    "capital": "Rome",
+    "lat": 41.89332,
+    "lon": 12.482932,
+    "iso2": "IT",
+    "iso3": "ITA",
+    "continent": "Europe"
+  },
+  {
+    "name": "Jamaica",
+    "capital": "Kingston",
+    "lat": 17.971215,
+    "lon": -76.792813,
+    "iso2": "JM",
+    "iso3": "JAM",
+    "continent": "Americas"
+  },
+  {
+    "name": "Japan",
+    "capital": "Tokyo",
+    "lat": 35.682839,
+    "lon": 139.759455,
+    "iso2": "JP",
+    "iso3": "JPN",
+    "continent": "Asia"
+  },
+  {
+    "name": "Jersey",
+    "capital": "Saint Helier",
+    "lat": 47.384387,
+    "lon": 4.683325,
+    "iso2": "JE",
+    "iso3": "JEY",
+    "continent": "Europe"
+  },
+  {
+    "name": "Jordan",
+    "capital": "Amman",
+    "lat": 31.951569,
+    "lon": 35.923962,
+    "iso2": "JO",
+    "iso3": "JOR",
+    "continent": "Asia"
+  },
+  {
+    "name": "Kazakhstan",
+    "capital": "Astana",
+    "lat": 51.12822,
+    "lon": 71.430668,
+    "iso2": "KZ",
+    "iso3": "KAZ",
+    "continent": "Asia"
+  },
+  {
+    "name": "Kenya",
+    "capital": "Nairobi",
+    "lat": -1.283253,
+    "lon": 36.817245,
+    "iso2": "KE",
+    "iso3": "KEN",
+    "continent": "Africa"
+  },
+  {
+    "name": "Kiribati",
+    "capital": "South Tarawa",
+    "lat": 1.349078,
+    "lon": 173.038651,
+    "iso2": "KI",
+    "iso3": "KIR",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Korea, Democratic People's Republic of",
+    "capital": "Pyongyang",
+    "lat": 39.019474,
+    "lon": 125.753388,
+    "iso2": "KP",
+    "iso3": "PRK",
+    "continent": "Asia"
+  },
+  {
+    "name": "Korea, Republic of",
+    "capital": "Seoul",
+    "lat": 37.566679,
+    "lon": 126.978291,
+    "iso2": "KR",
+    "iso3": "KOR",
+    "continent": "Asia"
+  },
+  {
+    "name": "Kuwait",
+    "capital": "Kuwait City",
+    "lat": 29.379709,
+    "lon": 47.973563,
+    "iso2": "KW",
+    "iso3": "KWT",
+    "continent": "Asia"
+  },
+  {
+    "name": "Kyrgyzstan",
+    "capital": "Bishkek",
+    "lat": 42.876562,
+    "lon": 74.607008,
+    "iso2": "KG",
+    "iso3": "KGZ",
+    "continent": "Asia"
+  },
+  {
+    "name": "Lao People's Democratic Republic",
+    "capital": "Vientiane",
+    "lat": 17.964099,
+    "lon": 102.613371,
+    "iso2": "LA",
+    "iso3": "LAO",
+    "continent": "Asia"
+  },
+  {
+    "name": "Latvia",
+    "capital": "Riga",
+    "lat": 56.949398,
+    "lon": 24.105185,
+    "iso2": "LV",
+    "iso3": "LVA",
+    "continent": "Europe"
+  },
+  {
+    "name": "Lebanon",
+    "capital": "Beirut",
+    "lat": 33.89592,
+    "lon": 35.47843,
+    "iso2": "LB",
+    "iso3": "LBN",
+    "continent": "Asia"
+  },
+  {
+    "name": "Lesotho",
+    "capital": "Maseru",
+    "lat": -29.310054,
+    "lon": 27.478222,
+    "iso2": "LS",
+    "iso3": "LSO",
+    "continent": "Africa"
+  },
+  {
+    "name": "Liberia",
+    "capital": "Monrovia",
+    "lat": 6.328034,
+    "lon": -10.797788,
+    "iso2": "LR",
+    "iso3": "LBR",
+    "continent": "Africa"
+  },
+  {
+    "name": "Libya",
+    "capital": "Tripoli",
+    "lat": 32.896672,
+    "lon": 13.177792,
+    "iso2": "LY",
+    "iso3": "LBY",
+    "continent": "Africa"
+  },
+  {
+    "name": "Liechtenstein",
+    "capital": "Vaduz",
+    "lat": 47.139286,
+    "lon": 9.522796,
+    "iso2": "LI",
+    "iso3": "LIE",
+    "continent": "Europe"
+  },
+  {
+    "name": "Lithuania",
+    "capital": "Vilnius",
+    "lat": 54.687046,
+    "lon": 25.282911,
+    "iso2": "LT",
+    "iso3": "LTU",
+    "continent": "Europe"
+  },
+  {
+    "name": "Luxembourg",
+    "capital": "Luxembourg",
+    "lat": 49.815868,
+    "lon": 6.129675,
+    "iso2": "LU",
+    "iso3": "LUX",
+    "continent": "Europe"
+  },
+  {
+    "name": "Madagascar",
+    "capital": "Antananarivo",
+    "lat": -18.910012,
+    "lon": 47.525581,
+    "iso2": "MG",
+    "iso3": "MDG",
+    "continent": "Africa"
+  },
+  {
+    "name": "Malawi",
+    "capital": "Lilongwe",
+    "lat": -13.987511,
+    "lon": 33.768144,
+    "iso2": "MW",
+    "iso3": "MWI",
+    "continent": "Africa"
+  },
+  {
+    "name": "Malaysia",
+    "capital": "Kuala Lumpur",
+    "lat": 3.151696,
+    "lon": 101.694237,
+    "iso2": "MY",
+    "iso3": "MYS",
+    "continent": "Asia"
+  },
+  {
+    "name": "Maldives",
+    "capital": "Malé",
+    "lat": 16.370036,
+    "lon": -2.290024,
+    "iso2": "MV",
+    "iso3": "MDV",
+    "continent": "Asia"
+  },
+  {
+    "name": "Mali",
+    "capital": "Bamako",
+    "lat": 12.605033,
+    "lon": -7.986514,
+    "iso2": "ML",
+    "iso3": "MLI",
+    "continent": "Africa"
+  },
+  {
+    "name": "Malta",
+    "capital": "Valletta",
+    "lat": 35.898982,
+    "lon": 14.513676,
+    "iso2": "MT",
+    "iso3": "MLT",
+    "continent": "Europe"
+  },
+  {
+    "name": "Marshall Islands",
+    "capital": "Majuro",
+    "lat": 7.090992,
+    "lon": 171.381635,
+    "iso2": "MH",
+    "iso3": "MHL",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Martinique",
+    "capital": "Fort-de-France",
+    "lat": 14.602796,
+    "lon": -61.067672,
+    "iso2": "MQ",
+    "iso3": "MTQ",
+    "continent": "Americas"
+  },
+  {
+    "name": "Mauritania",
+    "capital": "Nouakchott",
+    "lat": 18.079238,
+    "lon": -15.978007,
+    "iso2": "MR",
+    "iso3": "MRT",
+    "continent": "Africa"
+  },
+  {
+    "name": "Mauritius",
+    "capital": "Port Louis",
+    "lat": -20.163728,
+    "lon": 57.504533,
+    "iso2": "MU",
+    "iso3": "MUS",
+    "continent": "Africa"
+  },
+  {
+    "name": "Mayotte",
+    "capital": "Mamoudzou",
+    "lat": -12.780586,
+    "lon": 45.227991,
+    "iso2": "YT",
+    "iso3": "MYT",
+    "continent": "Africa"
+  },
+  {
+    "name": "Mexico",
+    "capital": "Mexico City",
+    "lat": 19.43263,
+    "lon": -99.133178,
+    "iso2": "MX",
+    "iso3": "MEX",
+    "continent": "Americas"
+  },
+  {
+    "name": "Micronesia, Federated States of",
+    "capital": "Palikir",
+    "lat": 6.920744,
+    "lon": 158.162714,
+    "iso2": "FM",
+    "iso3": "FSM",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Moldova, Republic of",
+    "capital": "Chișinău",
+    "lat": 47.024471,
+    "lon": 28.832253,
+    "iso2": "MD",
+    "iso3": "MDA",
+    "continent": "Europe"
+  },
+  {
+    "name": "Monaco",
+    "capital": "Monaco",
+    "lat": 43.732349,
+    "lon": 7.427683,
+    "iso2": "MC",
+    "iso3": "MCO",
+    "continent": "Europe"
+  },
+  {
+    "name": "Mongolia",
+    "capital": "Ulan Bator",
+    "lat": 47.918468,
+    "lon": 106.917702,
+    "iso2": "MN",
+    "iso3": "MNG",
+    "continent": "Asia"
+  },
+  {
+    "name": "Montserrat",
+    "capital": "Plymouth",
+    "lat": 50.371266,
+    "lon": -4.142566,
+    "iso2": "MS",
+    "iso3": "MSR",
+    "continent": "Americas"
+  },
+  {
+    "name": "Morocco",
+    "capital": "Rabat",
+    "lat": 34.022405,
+    "lon": -6.834543,
+    "iso2": "MA",
+    "iso3": "MAR",
+    "continent": "Africa"
+  },
+  {
+    "name": "Mozambique",
+    "capital": "Maputo",
+    "lat": -25.966213,
+    "lon": 32.56745,
+    "iso2": "MZ",
+    "iso3": "MOZ",
+    "continent": "Africa"
+  },
+  {
+    "name": "Namibia",
+    "capital": "Windhoek",
+    "lat": -22.574392,
+    "lon": 17.079069,
+    "iso2": "NA",
+    "iso3": "NAM",
+    "continent": "Africa"
+  },
+  {
+    "name": "Nauru",
+    "capital": "Yaren",
+    "lat": -0.547101,
+    "lon": 166.9164,
+    "iso2": "NR",
+    "iso3": "NRU",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Nepal",
+    "capital": "Kathmandu",
+    "lat": 27.708317,
+    "lon": 85.320582,
+    "iso2": "NP",
+    "iso3": "NPL",
+    "continent": "Asia"
+  },
+  {
+    "name": "Netherlands",
+    "capital": "Amsterdam",
+    "lat": 52.37276,
+    "lon": 4.893604,
+    "iso2": "NL",
+    "iso3": "NLD",
+    "continent": "Europe"
+  },
+  {
+    "name": "New Caledonia",
+    "capital": "Nouméa",
+    "lat": -22.274526,
+    "lon": 166.442419,
+    "iso2": "NC",
+    "iso3": "NCL",
+    "continent": "Oceania"
+  },
+  {
+    "name": "New Zealand",
+    "capital": "Wellington",
+    "lat": -41.288795,
+    "lon": 174.777211,
+    "iso2": "NZ",
+    "iso3": "NZL",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Nicaragua",
+    "capital": "Managua",
+    "lat": 12.145991,
+    "lon": -86.274666,
+    "iso2": "NI",
+    "iso3": "NIC",
+    "continent": "Americas"
+  },
+  {
+    "name": "Niger",
+    "capital": "Niamey",
+    "lat": 13.524834,
+    "lon": 2.109823,
+    "iso2": "NE",
+    "iso3": "NER",
+    "continent": "Africa"
+  },
+  {
+    "name": "Nigeria",
+    "capital": "Abuja",
+    "lat": 9.06433,
+    "lon": 7.489297,
+    "iso2": "NG",
+    "iso3": "NGA",
+    "continent": "Africa"
+  },
+  {
+    "name": "Niue",
+    "capital": "Alofi",
+    "lat": -19.053416,
+    "lon": -169.919199,
+    "iso2": "NU",
+    "iso3": "NIU",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Norfolk Island",
+    "capital": "Kingston",
+    "lat": 17.971215,
+    "lon": -76.792813,
+    "iso2": "NF",
+    "iso3": "NFK",
+    "continent": "Oceania"
+  },
+  {
+    "name": "North Macedonia",
+    "capital": "Skopje",
+    "lat": 41.996092,
+    "lon": 21.43165,
+    "iso2": "MK",
+    "iso3": "MKD",
+    "continent": "Europe"
+  },
+  {
+    "name": "Northern Mariana Islands",
+    "capital": "Saipan",
+    "lat": 15.190983,
+    "lon": 145.746853,
+    "iso2": "MP",
+    "iso3": "MNP",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Norway",
+    "capital": "Oslo",
+    "lat": 59.91333,
+    "lon": 10.73897,
+    "iso2": "NO",
+    "iso3": "NOR",
+    "continent": "Europe"
+  },
+  {
+    "name": "Oman",
+    "capital": "Muscat",
+    "lat": 23.599786,
+    "lon": 58.54513,
+    "iso2": "OM",
+    "iso3": "OMN",
+    "continent": "Asia"
+  },
+  {
+    "name": "Pakistan",
+    "capital": "Islamabad",
+    "lat": 33.693812,
+    "lon": 73.065151,
+    "iso2": "PK",
+    "iso3": "PAK",
+    "continent": "Asia"
+  },
+  {
+    "name": "Palau",
+    "capital": "Ngerulmud",
+    "lat": 7.500619,
+    "lon": 134.624301,
+    "iso2": "PW",
+    "iso3": "PLW",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Panama",
+    "capital": "Panama City",
+    "lat": 8.971449,
+    "lon": -79.53418,
+    "iso2": "PA",
+    "iso3": "PAN",
+    "continent": "Americas"
+  },
+  {
+    "name": "Papua New Guinea",
+    "capital": "Port Moresby",
+    "lat": -9.47433,
+    "lon": 147.15995,
+    "iso2": "PG",
+    "iso3": "PNG",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Paraguay",
+    "capital": "Asunción",
+    "lat": -25.280046,
+    "lon": -57.634381,
+    "iso2": "PY",
+    "iso3": "PRY",
+    "continent": "Americas"
+  },
+  {
+    "name": "Peru",
+    "capital": "Lima",
+    "lat": -12.062106,
+    "lon": -77.036526,
+    "iso2": "PE",
+    "iso3": "PER",
+    "continent": "Americas"
+  },
+  {
+    "name": "Philippines",
+    "capital": "Manila",
+    "lat": 14.590622,
+    "lon": 120.97997,
+    "iso2": "PH",
+    "iso3": "PHL",
+    "continent": "Asia"
+  },
+  {
+    "name": "Pitcairn",
+    "capital": "Adamstown",
+    "lat": -25.066667,
+    "lon": -130.100205,
+    "iso2": "PN",
+    "iso3": "PCN",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Poland",
+    "capital": "Warsaw",
+    "lat": 52.233717,
+    "lon": 21.071411,
+    "iso2": "PL",
+    "iso3": "POL",
+    "continent": "Europe"
+  },
+  {
+    "name": "Portugal",
+    "capital": "Lisbon",
+    "lat": 38.707751,
+    "lon": -9.136592,
+    "iso2": "PT",
+    "iso3": "PRT",
+    "continent": "Europe"
+  },
+  {
+    "name": "Puerto Rico",
+    "capital": "San Juan",
+    "lat": 18.465299,
+    "lon": -66.116666,
+    "iso2": "PR",
+    "iso3": "PRI",
+    "continent": "Americas"
+  },
+  {
+    "name": "Qatar",
+    "capital": "Doha",
+    "lat": 25.285633,
+    "lon": 51.526416,
+    "iso2": "QA",
+    "iso3": "QAT",
+    "continent": "Asia"
+  },
+  {
+    "name": "Romania",
+    "capital": "Bucharest",
+    "lat": 44.436141,
+    "lon": 26.10272,
+    "iso2": "RO",
+    "iso3": "ROU",
+    "continent": "Europe"
+  },
+  {
+    "name": "Russian Federation",
+    "capital": "Moscow",
+    "lat": 55.750446,
+    "lon": 37.617494,
+    "iso2": "RU",
+    "iso3": "RUS",
+    "continent": "Europe"
+  },
+  {
+    "name": "Rwanda",
+    "capital": "Kigali",
+    "lat": -1.88596,
+    "lon": 30.129675,
+    "iso2": "RW",
+    "iso3": "RWA",
+    "continent": "Africa"
+  },
+  {
+    "name": "Réunion",
+    "capital": "Saint-Denis",
+    "lat": 48.935773,
+    "lon": 2.358023,
+    "iso2": "RE",
+    "iso3": "REU",
+    "continent": "Africa"
+  },
+  {
+    "name": "Saint Helena, Ascension and Tristan da Cunha",
+    "capital": "Jamestown",
+    "lat": 37.210443,
+    "lon": -76.773893,
+    "iso2": "SH",
+    "iso3": "SHN",
+    "continent": "Africa"
+  },
+  {
+    "name": "Saint Kitts and Nevis",
+    "capital": "Basseterre",
+    "lat": 17.296092,
+    "lon": -62.722301,
+    "iso2": "KN",
+    "iso3": "KNA",
+    "continent": "Americas"
+  },
+  {
+    "name": "Saint Lucia",
+    "capital": "Castries",
+    "lat": 13.952589,
+    "lon": -60.987824,
+    "iso2": "LC",
+    "iso3": "LCA",
+    "continent": "Americas"
+  },
+  {
+    "name": "Saint Pierre and Miquelon",
+    "capital": "Saint-Pierre",
+    "lat": 48.383272,
+    "lon": 7.471873,
+    "iso2": "PM",
+    "iso3": "SPM",
+    "continent": "Americas"
+  },
+  {
+    "name": "Saint Vincent and the Grenadines",
+    "capital": "Kingstown",
+    "lat": 13.156186,
+    "lon": -61.227962,
+    "iso2": "VC",
+    "iso3": "VCT",
+    "continent": "Americas"
+  },
+  {
+    "name": "Samoa",
+    "capital": "Apia",
+    "lat": -13.834369,
+    "lon": -171.769279,
+    "iso2": "WS",
+    "iso3": "WSM",
+    "continent": "Oceania"
+  },
+  {
+    "name": "San Marino",
+    "capital": "City of San Marino",
+    "lat": 43.9364,
+    "lon": 12.446699,
+    "iso2": "SM",
+    "iso3": "SMR",
+    "continent": "Europe"
+  },
+  {
+    "name": "Sao Tome and Principe",
+    "capital": "São Tomé",
+    "lat": 0.338924,
+    "lon": 6.731303,
+    "iso2": "ST",
+    "iso3": "STP",
+    "continent": "Africa"
+  },
+  {
+    "name": "Saudi Arabia",
+    "capital": "Riyadh",
+    "lat": 24.631969,
+    "lon": 46.715065,
+    "iso2": "SA",
+    "iso3": "SAU",
+    "continent": "Asia"
+  },
+  {
+    "name": "Senegal",
+    "capital": "Dakar",
+    "lat": 14.693425,
+    "lon": -17.447938,
+    "iso2": "SN",
+    "iso3": "SEN",
+    "continent": "Africa"
+  },
+  {
+    "name": "Serbia",
+    "capital": "Belgrade",
+    "lat": 44.817813,
+    "lon": 20.456897,
+    "iso2": "RS",
+    "iso3": "SRB",
+    "continent": "Europe"
+  },
+  {
+    "name": "Seychelles",
+    "capital": "Victoria",
+    "lat": -36.59861,
+    "lon": 144.678005,
+    "iso2": "SC",
+    "iso3": "SYC",
+    "continent": "Africa"
+  },
+  {
+    "name": "Sierra Leone",
+    "capital": "Freetown",
+    "lat": 8.479004,
+    "lon": -13.26795,
+    "iso2": "SL",
+    "iso3": "SLE",
+    "continent": "Africa"
+  },
+  {
+    "name": "Singapore",
+    "capital": "Singapore",
+    "lat": 1.357107,
+    "lon": 103.819499,
+    "iso2": "SG",
+    "iso3": "SGP",
+    "continent": "Asia"
+  },
+  {
+    "name": "Slovakia",
+    "capital": "Bratislava",
+    "lat": 48.151699,
+    "lon": 17.109306,
+    "iso2": "SK",
+    "iso3": "SVK",
+    "continent": "Europe"
+  },
+  {
+    "name": "Slovenia",
+    "capital": "Ljubljana",
+    "lat": 46.04998,
+    "lon": 14.50686,
+    "iso2": "SI",
+    "iso3": "SVN",
+    "continent": "Europe"
+  },
+  {
+    "name": "Solomon Islands",
+    "capital": "Honiara",
+    "lat": -9.431077,
+    "lon": 159.955255,
+    "iso2": "SB",
+    "iso3": "SLB",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Somalia",
+    "capital": "Mogadishu",
+    "lat": 2.042778,
+    "lon": 45.338564,
+    "iso2": "SO",
+    "iso3": "SOM",
+    "continent": "Africa"
+  },
+  {
+    "name": "South Africa",
+    "capital": "Pretoria",
+    "lat": -25.745937,
+    "lon": 28.187944,
+    "iso2": "ZA",
+    "iso3": "ZAF",
+    "continent": "Africa"
+  },
+  {
+    "name": "South Georgia and the South Sandwich Islands",
+    "capital": "King Edward Point",
+    "lat": -54.283545,
+    "lon": -36.494636,
+    "iso2": "GS",
+    "iso3": "SGS",
+    "continent": "Americas"
+  },
+  {
+    "name": "South Sudan",
+    "capital": "Juba",
+    "lat": 4.847202,
+    "lon": 31.595166,
+    "iso2": "SS",
+    "iso3": "SSD",
+    "continent": "Africa"
+  },
+  {
+    "name": "Spain",
+    "capital": "Madrid",
+    "lat": 40.416705,
+    "lon": -3.703582,
+    "iso2": "ES",
+    "iso3": "ESP",
+    "continent": "Europe"
+  },
+  {
+    "name": "Sri Lanka",
+    "capital": "Colombo",
+    "lat": 6.934997,
+    "lon": 79.853846,
+    "iso2": "LK",
+    "iso3": "LKA",
+    "continent": "Asia"
+  },
+  {
+    "name": "Sudan",
+    "capital": "Khartoum",
+    "lat": 15.593325,
+    "lon": 32.53565,
+    "iso2": "SD",
+    "iso3": "SDN",
+    "continent": "Africa"
+  },
+  {
+    "name": "Suriname",
+    "capital": "Paramaribo",
+    "lat": 5.821609,
+    "lon": -55.177043,
+    "iso2": "SR",
+    "iso3": "SUR",
+    "continent": "Americas"
+  },
+  {
+    "name": "Svalbard and Jan Mayen",
+    "capital": "Longyearbyen",
+    "lat": 78.223156,
+    "lon": 15.646366,
+    "iso2": "SJ",
+    "iso3": "SJM",
+    "continent": "Europe"
+  },
+  {
+    "name": "Sweden",
+    "capital": "Stockholm",
+    "lat": 59.325117,
+    "lon": 18.071094,
+    "iso2": "SE",
+    "iso3": "SWE",
+    "continent": "Europe"
+  },
+  {
+    "name": "Switzerland",
+    "capital": "Bern",
+    "lat": 46.948271,
+    "lon": 7.451451,
+    "iso2": "CH",
+    "iso3": "CHE",
+    "continent": "Europe"
+  },
+  {
+    "name": "Syrian Arab Republic",
+    "capital": "Damascus",
+    "lat": 33.51307,
+    "lon": 36.309581,
+    "iso2": "SY",
+    "iso3": "SYR",
+    "continent": "Asia"
+  },
+  {
+    "name": "Taiwan, Province of China",
+    "capital": "Taipei",
+    "lat": 25.03752,
+    "lon": 121.56368,
+    "iso2": "TW",
+    "iso3": "TWN",
+    "continent": "Asia"
+  },
+  {
+    "name": "Tajikistan",
+    "capital": "Dushanbe",
+    "lat": 38.542584,
+    "lon": 68.815214,
+    "iso2": "TJ",
+    "iso3": "TJK",
+    "continent": "Asia"
+  },
+  {
+    "name": "Tanzania, United Republic of",
+    "capital": "Dodoma",
+    "lat": -6.337282,
+    "lon": 35.737177,
+    "iso2": "TZ",
+    "iso3": "TZA",
+    "continent": "Africa"
+  },
+  {
+    "name": "Thailand",
+    "capital": "Bangkok",
+    "lat": 13.754253,
+    "lon": 100.493087,
+    "iso2": "TH",
+    "iso3": "THA",
+    "continent": "Asia"
+  },
+  {
+    "name": "Timor-Leste",
+    "capital": "Dili",
+    "lat": 28.651718,
+    "lon": 77.221939,
+    "iso2": "TL",
+    "iso3": "TLS",
+    "continent": "Asia"
+  },
+  {
+    "name": "Togo",
+    "capital": "Lomé",
+    "lat": 6.130419,
+    "lon": 1.215829,
+    "iso2": "TG",
+    "iso3": "TGO",
+    "continent": "Africa"
+  },
+  {
+    "name": "Tokelau",
+    "capital": "Fakaofo",
+    "lat": -9.374305,
+    "lon": -171.264536,
+    "iso2": "TK",
+    "iso3": "TKL",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Tonga",
+    "capital": "Nuku'alofa",
+    "lat": -21.13434,
+    "lon": -175.201808,
+    "iso2": "TO",
+    "iso3": "TON",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Trinidad and Tobago",
+    "capital": "Port of Spain",
+    "lat": 10.657268,
+    "lon": -61.518017,
+    "iso2": "TT",
+    "iso3": "TTO",
+    "continent": "Americas"
+  },
+  {
+    "name": "Tunisia",
+    "capital": "Tunis",
+    "lat": 33.843941,
+    "lon": 9.400138,
+    "iso2": "TN",
+    "iso3": "TUN",
+    "continent": "Africa"
+  },
+  {
+    "name": "Turkmenistan",
+    "capital": "Ashgabat",
+    "lat": 37.939668,
+    "lon": 58.387426,
+    "iso2": "TM",
+    "iso3": "TKM",
+    "continent": "Asia"
+  },
+  {
+    "name": "Tuvalu",
+    "capital": "Funafuti",
+    "lat": -8.534995,
+    "lon": 179.11865,
+    "iso2": "TV",
+    "iso3": "TUV",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Türkiye",
+    "capital": "Ankara",
+    "lat": 39.920777,
+    "lon": 32.854067,
+    "iso2": "TR",
+    "iso3": "TUR",
+    "continent": "Asia"
+  },
+  {
+    "name": "Uganda",
+    "capital": "Kampala",
+    "lat": 0.317714,
+    "lon": 32.581354,
+    "iso2": "UG",
+    "iso3": "UGA",
+    "continent": "Africa"
+  },
+  {
+    "name": "Ukraine",
+    "capital": "Kiev",
+    "lat": 50.450034,
+    "lon": 30.524136,
+    "iso2": "UA",
+    "iso3": "UKR",
+    "continent": "Europe"
+  },
+  {
+    "name": "United Arab Emirates",
+    "capital": "Abu Dhabi",
+    "lat": 24.474796,
+    "lon": 54.370576,
+    "iso2": "AE",
+    "iso3": "ARE",
+    "continent": "Asia"
+  },
+  {
+    "name": "United Kingdom",
+    "capital": "London",
+    "lat": 51.507322,
+    "lon": -0.127647,
+    "iso2": "GB",
+    "iso3": "GBR",
+    "continent": "Europe"
+  },
+  {
+    "name": "United States",
+    "capital": "Washington D.C.",
+    "lat": 38.894986,
+    "lon": -77.036571,
+    "iso2": "US",
+    "iso3": "USA",
+    "continent": "Americas"
+  },
+  {
+    "name": "Uruguay",
+    "capital": "Montevideo",
+    "lat": -34.905904,
+    "lon": -56.191357,
+    "iso2": "UY",
+    "iso3": "URY",
+    "continent": "Americas"
+  },
+  {
+    "name": "Uzbekistan",
+    "capital": "Tashkent",
+    "lat": 41.312336,
+    "lon": 69.278708,
+    "iso2": "UZ",
+    "iso3": "UZB",
+    "continent": "Asia"
+  },
+  {
+    "name": "Vanuatu",
+    "capital": "Port Vila",
+    "lat": -17.741497,
+    "lon": 168.315016,
+    "iso2": "VU",
+    "iso3": "VUT",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Venezuela, Bolivarian Republic of",
+    "capital": "Caracas",
+    "lat": 10.506098,
+    "lon": -66.914602,
+    "iso2": "VE",
+    "iso3": "VEN",
+    "continent": "Americas"
+  },
+  {
+    "name": "Viet Nam",
+    "capital": "Hanoi",
+    "lat": 21.02945,
+    "lon": 105.854444,
+    "iso2": "VN",
+    "iso3": "VNM",
+    "continent": "Asia"
+  },
+  {
+    "name": "Wallis and Futuna",
+    "capital": "Mata-Utu",
+    "lat": -13.282042,
+    "lon": -176.174022,
+    "iso2": "WF",
+    "iso3": "WLF",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Western Sahara",
+    "capital": "El Aaiún",
+    "lat": 27.154512,
+    "lon": -13.195392,
+    "iso2": "EH",
+    "iso3": "ESH",
+    "continent": "Africa"
+  },
+  {
+    "name": "Yemen",
+    "capital": "Sana'a",
+    "lat": 15.353857,
+    "lon": 44.205884,
+    "iso2": "YE",
+    "iso3": "YEM",
+    "continent": "Asia"
+  },
+  {
+    "name": "Zambia",
+    "capital": "Lusaka",
+    "lat": -15.416449,
+    "lon": 28.282154,
+    "iso2": "ZM",
+    "iso3": "ZMB",
+    "continent": "Africa"
+  },
+  {
+    "name": "Zimbabwe",
+    "capital": "Harare",
+    "lat": -17.831773,
+    "lon": 31.045686,
+    "iso2": "ZW",
+    "iso3": "ZWE",
+    "continent": "Africa"
+  }
+]
