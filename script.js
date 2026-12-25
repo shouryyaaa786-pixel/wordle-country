@@ -18,6 +18,8 @@ function display(data) {
     flag.src = flagURL;
 
     console.log(targetCountry.name);
+
+    // if()
 }
 
 countries();
@@ -26,20 +28,23 @@ countries();
 
 let textbox = document.querySelector(".input");
 let message = document.querySelector(".message");
+let streakCount=Number(localStorage.getItem("streak"))||0;
+
 let streak = document.querySelector(".streak");
 
-streak.textContent = `streak:${localStorage.getItem("streak") || 0}`;
+
+streak.textContent = `Streak: ${streakCount} `;
 
 textbox.addEventListener("input",()=>{
     console.log(textbox.value);
 })
 
-window.addEventListener("keydown",(e)=>{
+textbox.addEventListener("keydown",(e)=>{
     if(e.key==="Enter"){
         if(textbox.value.toLowerCase()===targetCountry.name.toLowerCase()){
             alert("Correct!");
-            streak++;
-            localStorage.setItem("streak",streak);
+            streakCount++;
+            localStorage.setItem("streak",streakCount);
 
             window.location.reload();
         }
@@ -47,6 +52,27 @@ window.addEventListener("keydown",(e)=>{
             message.textContent=`wrong guess again!`;
 
             textbox.value="";
+            streakCount=0;
+            localStorage.setItem("streak",streakCount);
+
+            window.location.reload();
 
         }
     }})
+
+
+    let mode=document.querySelectorAll(".mode");
+
+    let difficulty;
+
+
+
+mode.forEach((btn)=>{
+    btn.addEventListener("click",()=>{
+       
+        difficulty=btn.value;
+         console.log(difficulty);
+    })})
+
+
+
