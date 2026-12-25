@@ -9,6 +9,8 @@ function display(data) {
     let country = Math.floor(Math.random() * data.length);
 
     targetCountry = data[country];
+    continent=data[continent];
+    capital=data[capital];
 
 
 
@@ -19,13 +21,16 @@ function display(data) {
 
     console.log(targetCountry.name);
 
-    // if()
+     
 }
 
 countries();
 
 
+let continent=document.querySelector(".continent");
 
+
+let capital=document.querySelector(".capital");
 let textbox = document.querySelector(".input");
 let message = document.querySelector(".message");
 let streakCount=Number(localStorage.getItem("streak"))||0;
@@ -71,7 +76,20 @@ mode.forEach((btn)=>{
     btn.addEventListener("click",()=>{
        
         difficulty=btn.value;
-         console.log(difficulty);
+        //  console.log(difficulty);
+         if(difficulty=="easy"){
+        // continent.hidden=false;
+        // capital.hidden=false;
+        // flag.hidden=false
+        console.log(difficulty);
+        
+
+
+     }else if(difficulty="medium"){
+        console.log("medium")
+     }else{
+        console.log("hard")
+     }
     })})
 
 
