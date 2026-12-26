@@ -1,0 +1,44 @@
+body{
+    background-color: rgb(28, 32, 38);
+}
+
+.navbar{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+}
+.heading{
+    text-align: center;
+}
+.mode{
+    margin: 2px;
+    width: 85px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+.mode:hover{
+    color: aliceblue;
+    background-color: black;
+}
+.center{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+.capital{
+    color: aliceblue;
+}
+.continent{
+    color: rgb(150, 165, 179);
+}
+
+.text{
+    margin: 5px;
+}
+.change{
+    margin: 5px;
+}

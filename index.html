@@ -4,27 +4,34 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="index.css">
 </head>
 <body>
 
-
+<h1 class="heading">Country Guessing Game</h1>
     <div class="navbar">
-        <h1>Country Guessing Game</h1>
+        
         <button class="mode" value="easy">Easy</button>
         <button class="mode" value="medium">Medium</button>
         <button class="mode" value="hard">Hard</button>
+        <button class="mode" value="extreme">Extreme</button>
     </div>
-
+<div class="center">
     <img  class="flag" hidden></img>
-    <p hidden class="continent">continent</p>
-    <p hidden class="capital">capital</p>
+    <h2 hidden class="continent">continent</h2>
+    <h2 hidden class="capital">capital</h2>
 
     <p class="message" hidden></p>
 
     <p class="streak" hidden>streak</p>
     <p hidden class="length">length</p>
 
-    <input type="text" placeholder="enter name" class="input">
+    <input type="text" placeholder="enter name" class="input" hidden>
+
+
+    <button class="change" hidden>change mode</button>
+
+    </div>
 
     <script src="script.js"></script>
 

@@ -1,3 +1,5 @@
+let flag;
+let targetCountry;
 async function countries() {
     let res = await fetch("countries.json");
     let data = await res.json();
@@ -9,22 +11,22 @@ function display(data) {
     let country = Math.floor(Math.random() * data.length);
 
     targetCountry = data[country];
-    continent=data[continent];
-    capital=data[capital];
+  
+    
 
 
 
     let flagURL = `https://flagcdn.com/w320/${targetCountry.iso2.toLowerCase()}.png`;
 
-    let flag = document.querySelector(".flag");
+     flag = document.querySelector(".flag");
     flag.src = flagURL;
 
-    console.log(targetCountry.name);
+   
 
      
 }
+ countries();
 
-countries();
 
 
 let continent=document.querySelector(".continent");
@@ -70,27 +72,61 @@ textbox.addEventListener("keydown",(e)=>{
 
     let difficulty;
 
-
+// console.log(targetCountry);
+// console.log(targetCountry.continent);
+// console.log(targetCountry.capital);
 
 mode.forEach((btn)=>{
     btn.addEventListener("click",()=>{
        
+       
         difficulty=btn.value;
         //  console.log(difficulty);
-         if(difficulty=="easy"){
-        // continent.hidden=false;
-        // capital.hidden=false;
-        // flag.hidden=false
-        console.log(difficulty);
+         if(difficulty==="easy"){
+            // window.location.reload();
+        continent.hidden=false;
+        continent.textContent=targetCountry.continent;
+
+        capital.hidden=false;
+        capital.textContent=targetCountry.capital;
+        flag.hidden=false;
+        textbox.hidden=false;
+        change.hidden=false;
+
+        
+        // console.log(difficulty);
         
 
 
-     }else if(difficulty="medium"){
-        console.log("medium")
-     }else{
-        console.log("hard")
+     }else if(difficulty==="medium"){
+        continent.hidden=false;
+        continent.textContent=targetCountry.continent;
+        flag.hidden=false;
+        textbox.hidden=false;
+        change.hidden=false;
+
+
+        // console.log("medium")
+     }else if(difficulty==="hard"){
+        flag.hidden=false;
+        textbox.hidden=false;
+        change.hidden=false;
+        // console.log("hard")
      }
+     else if(difficulty==="extreme"){
+        
+     }
+
+     mode.forEach((btn)=>{
+        btn.hidden=true;
+     })
     })})
+
+    let change=document.querySelector(".change")
+
+    change.addEventListener("click",()=>{
+        window.location.reload();
+    })
 
 
 
