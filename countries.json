@@ -207,7 +207,7 @@
     "continent": "Asia"
   },
   {
-    "name": "Bolivia, Plurinational State of",
+    "name": "Bolivia",
     "capital": "Sucre",
     "lat": -19.047725,
     "lon": -65.259431,
@@ -252,7 +252,7 @@
     "continent": "Africa"
   },
   {
-    "name": "Brunei Darussalam",
+    "name": "Brunei",
     "capital": "Bandar Seri Begawan",
     "lat": 4.889545,
     "lon": 114.941757,
@@ -378,7 +378,7 @@
     "continent": "Oceania"
   },
   {
-    "name": "Cocos (Keeling) Islands",
+    "name": "Cocos Islands",
     "capital": "West Island",
     "lat": -12.189848,
     "lon": 96.830449,
@@ -477,7 +477,7 @@
     "continent": "Europe"
   },
   {
-    "name": "Côte d'Ivoire",
+    "name": "Cote d'Ivoire",
     "capital": "Yamoussoukro",
     "lat": 6.809107,
     "lon": -5.273263,
@@ -792,7 +792,7 @@
     "continent": "Africa"
   },
   {
-    "name": "Guinea-Bissau",
+    "name": "Guinea Bissau",
     "capital": "Bissau",
     "lat": 11.861324,
     "lon": -15.583055,
@@ -873,7 +873,7 @@
     "continent": "Asia"
   },
   {
-    "name": "Iran, Islamic Republic of",
+    "name": "Iran",
     "capital": "Tehran",
     "lat": 35.700618,
     "lon": 51.401378,
