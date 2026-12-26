@@ -29,7 +29,7 @@ body{
     align-items: center;
     
 }
-.capital{
+.capital,.message{
     color: aliceblue;
 }
 .continent{
