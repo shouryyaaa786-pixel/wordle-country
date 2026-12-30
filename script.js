@@ -75,7 +75,7 @@ textbox.addEventListener("keydown", (e) => {
         }
         else {
             message.hidden = false;
-            message.textContent = `wrong guess again! ${dist.toFixed(2)} away from ${guessedCntry.name}`;
+            message.textContent = `wrong guess again! ${dist.toFixed(2)} Km away from ${guessedCntry.name}`;
 
             textbox.value = "";
             streakCount = 0;
@@ -133,7 +133,8 @@ mode.forEach((btn) => {
             change.hidden = false;
             // console.log("hard")
         }
-        else if (difficulty === "hard") {
+        else if (difficulty === "extreme") {
+             textbox.hidden = false;
 
         }
 
